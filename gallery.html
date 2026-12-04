@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Spice Garden</title>
+  <meta name="description" content="Photos of the food and seating at Spice Garden, Ramgarh Cantonment.">
+  <meta property="og:title" content="Gallery | Spice Garden">
+  <meta property="og:description" content="Photos of the food and seating at Spice Garden, Ramgarh Cantonment.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header: text wordmark (no logo) and navigation -->
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Spice Garden</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu &#9776;</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section>
+      <h1>Gallery</h1>
+      <p>Tap a photo to enlarge it.</p>
+      <div class="gallery">
+        <a href="images/dining-table.jpg"><img src="images/dining-table.jpg" alt="Table laid with curries, naan and a red rose" loading="lazy"></a>
+        <a href="images/food-spread.jpg"><img src="images/food-spread.jpg" alt="Close view of curries and naan on blue plates" loading="lazy"></a>
+        <a href="images/drink.jpg"><img src="images/drink.jpg" alt="Tall red layered drink with ice and lemon" loading="lazy"></a>
+        <a href="images/garden-seating.jpg"><img src="images/garden-seating.jpg" alt="Leafy plants under a fabric canopy" loading="lazy"></a>
+        <a href="images/placeholder-1.svg"><img src="images/placeholder-1.svg" alt="Placeholder for a food photo" loading="lazy"></a>
+        <a href="images/placeholder-2.svg"><img src="images/placeholder-2.svg" alt="Placeholder for a party or event photo" loading="lazy"></a>
+      </div>
+    </section>
+
+    <!-- Lightbox: the native dialog element handles focus and the Esc key -->
+    <dialog class="lightbox" aria-label="Enlarged photo">
+      <img src="images/dining-table.jpg" alt="">
+      <div>
+        <button type="button" data-step="-1">&larr; Previous</button>
+        <button type="button" data-close>Close</button>
+        <button type="button" data-step="1">Next &rarr;</button>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <p class="wordmark">Spice Garden</p>
+    <address>Gandhi Chowk, Ramgarh Cantonment, Jharkhand</address>
+    <p>Open all week, 11:30 am to 10:00 pm</p>
+    <p><a href="tel:+918292682001">8292682001</a> &middot; <a href="mailto:spicegardenram@gmail.com">spicegardenram@gmail.com</a></p>
+  </footer>
+
+  <!-- Bottom bar: shown on phones only -->
+  <nav class="bottom-bar" aria-label="Quick actions">
+    <a href="tel:+918292682001">Call</a>
+    <a href="https://wa.me/918292682001" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="contact.html#booking">Book</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

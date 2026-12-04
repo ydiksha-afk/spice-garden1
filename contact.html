@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book or contact | Spice Garden</title>
+  <meta name="description" content="Request a table or party booking at Spice Garden, or call 8292682001.">
+  <meta property="og:title" content="Book or contact | Spice Garden">
+  <meta property="og:description" content="Request a table or party booking at Spice Garden, or call 8292682001.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header: text wordmark (no logo) and navigation -->
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Spice Garden</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu &#9776;</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="booking">
+      <h1>Book or contact us</h1>
+      <p>Send a request below. Your booking is final only after we confirm it. For food orders, please <a href="tel:+918292682001">call us</a>.</p>
+      <!-- REPLACE YOUR_FORM_ID with your Formspree form ID. Until then the form opens an email app. -->
+      <form id="booking-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="phone">Phone (10 digits)</label>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" autocomplete="tel-national" required>
+        <label for="date">Date (for bookings)</label>
+        <input id="date" name="date" type="date">
+        <label for="time">Time (11:30 am to 10 pm)</label>
+        <input id="time" name="time" type="time" min="11:30" max="22:00">
+        <label for="guests">Number of guests</label>
+        <input id="guests" name="guests" type="number" min="1">
+        <label for="occasion">Occasion</label>
+        <select id="occasion" name="occasion">
+          <option>Table booking</option><option>Party</option><option>Get-together</option><option>Date</option><option>General question</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+        <button class="button" type="submit">Send request</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+    <section>
+      <h2>Find us</h2>
+      <p>Gandhi Chowk, Ramgarh Cantonment, Jharkhand<br>Open all week, 11:30 am to 10:00 pm</p>
+      <!-- CHECK: make sure the pin shows the correct building -->
+      <iframe class="map" title="Map showing Spice Garden" src="https://www.google.com/maps?q=Spice+Garden,+Gandhi+Chowk,+Ramgarh+Cantonment,+Jharkhand&amp;output=embed" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="wordmark">Spice Garden</p>
+    <address>Gandhi Chowk, Ramgarh Cantonment, Jharkhand</address>
+    <p>Open all week, 11:30 am to 10:00 pm</p>
+    <p><a href="tel:+918292682001">8292682001</a> &middot; <a href="mailto:spicegardenram@gmail.com">spicegardenram@gmail.com</a></p>
+  </footer>
+
+  <!-- Bottom bar: shown on phones only -->
+  <nav class="bottom-bar" aria-label="Quick actions">
+    <a href="tel:+918292682001">Call</a>
+    <a href="https://wa.me/918292682001" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="contact.html#booking">Book</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

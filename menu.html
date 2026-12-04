@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Spice Garden</title>
+  <meta name="description" content="Vegetarian Chinese and Indian dishes at Spice Garden, Ramgarh Cantonment.">
+  <meta property="og:title" content="Menu | Spice Garden">
+  <meta property="og:description" content="Vegetarian Chinese and Indian dishes at Spice Garden, Ramgarh Cantonment.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header: text wordmark (no logo) and navigation -->
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Spice Garden</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu &#9776;</button>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section>
+      <h1>Our menu</h1>
+      <div class="filters" role="group" aria-label="Filter by cuisine">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="chinese" aria-pressed="false">Chinese</button>
+        <button type="button" data-filter="north" aria-pressed="false">North Indian</button>
+        <button type="button" data-filter="south" aria-pressed="false">South Indian</button>
+      </div>
+      <div class="menu-group" data-group="chinese">
+        <h2>Chinese</h2>
+        <ul class="dishes">
+          <li><h3>Veg Manchurian</h3><p>Vegetable dumplings in a savoury sauce.</p></li>
+          <li><h3>Veg Hakka Noodles <span class="todo">[CONFIRM]</span></h3><p>Stir-fried noodles with vegetables.</p></li>
+          <li><h3>Veg Fried Rice <span class="todo">[CONFIRM]</span></h3><p>Wok-tossed rice with vegetables.</p></li>
+          <li><h3>Chilli Paneer <span class="todo">[CONFIRM]</span></h3><p>Paneer tossed with peppers and chilli.</p></li>
+          <li><h3>Spring Rolls <span class="todo">[CONFIRM]</span></h3><p>Crisp rolls with a vegetable filling.</p></li>
+        </ul>
+      </div>
+      <div class="menu-group" data-group="north">
+        <h2>North Indian</h2>
+        <ul class="dishes">
+          <li><h3>Paneer Butter Masala</h3><p>Paneer in a buttery tomato gravy.</p></li>
+          <li><h3>Kadhai Paneer</h3><p>Paneer and peppers with kadhai spices.</p></li>
+          <li><h3>Veg Kadhai</h3><p>Mixed vegetables with kadhai spices.</p></li>
+          <li><h3>Butter Tandoori Roti</h3><p>Tandoor-baked bread with butter.</p></li>
+          <li><h3>Dal Makhani <span class="todo">[CONFIRM]</span></h3><p>Slow-cooked black lentils.</p></li>
+        </ul>
+      </div>
+      <div class="menu-group" data-group="south">
+        <h2>South Indian</h2>
+        <ul class="dishes">
+          <li><h3>Masala Dosa <span class="todo">[CONFIRM]</span></h3><p>Crisp dosa with spiced potato.</p></li>
+          <li><h3>Idli Sambar <span class="todo">[CONFIRM]</span></h3><p>Steamed rice cakes with lentil stew.</p></li>
+          <li><h3>Uttapam <span class="todo">[CONFIRM]</span></h3><p>Thick pancake with toppings.</p></li>
+        </ul>
+      </div>
+      <p class="center"><a class="button" href="tel:+918292682001">Call to order</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="wordmark">Spice Garden</p>
+    <address>Gandhi Chowk, Ramgarh Cantonment, Jharkhand</address>
+    <p>Open all week, 11:30 am to 10:00 pm</p>
+    <p><a href="tel:+918292682001">8292682001</a> &middot; <a href="mailto:spicegardenram@gmail.com">spicegardenram@gmail.com</a></p>
+  </footer>
+
+  <!-- Bottom bar: shown on phones only -->
+  <nav class="bottom-bar" aria-label="Quick actions">
+    <a href="tel:+918292682001">Call</a>
+    <a href="https://wa.me/918292682001" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="contact.html#booking">Book</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
